@@ -1,0 +1,16 @@
+,smiles_neutral,nearest_drug,nearest_class,max_sim,QED,SAS,logS_pred,sim_to_ESOL,MW,logP,TPSA
+17586,O=C1NC(=O)[C@H](Cc2ccc(-n3cccn3)cc2)S1,rosiglitazone,thiazolidinedione,0.47,0.93,2.81,-3.25,0.2,273.32,1.77,63.99
+11144,Cn1cc(CC(=O)N2CCn3c(nnc3C(F)(F)F)C2)c2ccccc21,sitagliptin,DPP-4 inhibitor,0.46,0.7,2.6,-2.93,0.21,363.34,2.37,55.95
+15069,CC1CCN(c2nc3c(c(=O)n(Cc4ccccc4)c(=O)n3C)n2C)CC1,linagliptin,DPP-4 inhibitor,0.45,0.71,2.32,-3.15,0.25,367.45,1.72,65.06
+24602,C[C@H]1CC[C@@H]([C@@H](Cc2ccccc2)C(=O)O)C[C@@H]1C,nateglinide,meglitinide,0.44,0.89,3.66,-4.08,0.34,260.38,4.0,37.3
+21700,Cc1ccc(S(=O)(=O)N[C@@H]2CCC[C@@H](C)C2)cc1,gliclazide,sulfonylurea,0.43,0.92,2.58,-3.57,0.34,267.39,2.85,46.17
+12980,O=C(N[C@H](Cc1ccccc1)C(=O)O)c1nnn[nH]1,nateglinide,meglitinide,0.42,0.67,4.02,-2.07,0.29,261.24,-0.37,120.86
+359,COc1ccc(C(=O)NCCc2ccc(S(N)(=O)=O)cc2)cc1F,glibenclamide,sulfonylurea,0.41,0.82,1.81,-3.55,0.29,352.39,1.45,98.49
+7984,CCOc1ccccc1[C@H](CC(C)C)NC(=O)N1CCC(NC(C)=O)CC1,repaglinide,meglitinide,0.41,0.77,2.7,-3.74,0.28,375.51,3.48,70.67
+13310,O=C(O)[C@@H](Cc1ccccc1)NC(=O)N1CCN(c2ccc(F)cc2)CC1,nateglinide,meglitinide,0.4,0.85,2.66,-4.48,0.26,371.41,2.35,72.88
+17888,CCC1CCC(NC(=O)[C@H](Cc2ccccc2)NC(N)=O)CC1,nateglinide,meglitinide,0.4,0.75,2.42,-3.93,0.33,317.43,2.35,84.22
+10298,COc1ccc(Cl)cc1NC(=O)CN(C)[C@@H](C)C(=O)NC(=O)NC1CCCC1,glibenclamide,sulfonylurea,0.4,0.64,3.64,-3.79,0.3,410.9,2.38,99.77
+9881,CCn1c(N2CCC[C@H](C(=O)NCc3ccco3)C2)cc(=O)n(C)c1=O,alogliptin,DPP-4 inhibitor,0.39,0.85,2.95,-3.01,0.18,360.41,0.69,89.48
+15446,CN(C)C(=O)N1CCC[C@H]1C#N,vildagliptin,DPP-4 inhibitor,0.38,0.53,3.07,-3.11,0.32,167.21,0.66,47.34
+18141,CCNC(=O)C1CCN(CC(=O)N[C@H](c2ccccc2)C2CC2)CC1,nateglinide,meglitinide,0.38,0.8,3.75,-3.73,0.28,343.47,2.1,61.44
+28699,Cc1nc(Cl)sc1C(=O)N[C@H](Cc1ccccc1)C1CC1,nateglinide,meglitinide,0.38,0.91,2.73,-4.61,0.29,320.85,3.86,41.99

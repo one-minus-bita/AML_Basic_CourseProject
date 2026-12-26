@@ -1,0 +1,6 @@
+model / split,ROC AUC,PR AUC,PR AUC 95% CI,precision,recall,F1,accuracy,TP,FP,FN,positives
+"LR, 8 structural counts - random",0.946,0.316,0.23-0.43,0.408,0.32,0.358,0.982,31,45,66,97
+LR (fingerprint + counts) - random,0.957,0.468,0.38-0.56,0.577,0.423,0.488,0.986,41,30,56,97
+baseline: always 'compliant' - random,0.5,0.016,0.01-0.02,0.0,0.0,0.0,0.984,0,0,97,97
+"LR, 8 structural counts - scaffold",0.949,0.216,0.16-0.30,0.315,0.378,0.343,0.978,34,74,56,90
+LR (fingerprint + counts) - scaffold,0.941,0.285,0.20-0.38,0.267,0.444,0.333,0.973,40,110,50,90

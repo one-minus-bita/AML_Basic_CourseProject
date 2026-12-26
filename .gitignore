@@ -1,0 +1,5 @@
+cache/
+data/250k_rndm_zinc_drugs_clean_3.csv
+.ipynb_checkpoints/
+__pycache__/
+*.zip

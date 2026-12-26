@@ -1,0 +1,10 @@
+,random split,random split,random split,scaffold split,scaffold split,scaffold split
+,RMSE,95% CI,R2,RMSE,95% CI,R2
+model,,,,,,
+mean of the training set,2.288,2.07-2.50,-0.001,2.444,2.24-2.63,-0.063
+Delaney 2004 equation (published coefficients),1.198,1.07-1.32,0.726,1.246,1.11-1.37,0.724
+"linear, 4 ESOL descriptors (refit)",1.156,1.02-1.29,0.744,1.145,1.03-1.26,0.767
+"Ridge (tuned), all descriptors",0.736,0.62-0.85,0.897,0.653,0.58-0.72,0.924
+"SVR (tuned), all descriptors",0.7,0.59-0.82,0.906,0.61,0.51-0.71,0.934
+"Random forest (tuned), all descriptors",0.683,0.58-0.80,0.911,0.678,0.58-0.77,0.918
+"Extra trees (tuned), all descriptors",0.666,0.55-0.79,0.915,0.659,0.57-0.74,0.923
